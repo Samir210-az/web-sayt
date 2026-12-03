@@ -32,6 +32,15 @@ import './layout-variants.css'
 export const metadata: Metadata = {
   title: { default: 'web-sayt: şirkətinizin saytını özünüz yaradın', template: '%s | web-sayt' },
   description: 'Hazır şablon seçin, mətni və şəkli səhifənin üstündə birbaşa dəyişin, öz bölmələrinizi əlavə edin.',
+  metadataBase: new URL('https://websayt.aze-ai.az'),
+  openGraph: {
+    type: 'website',
+    url: 'https://websayt.aze-ai.az/',
+    title: 'web-sayt — Saytınızı özünüz yaradın',
+    description: 'Hazır şablon seçin, mətni və şəkli səhifənin üstündə birbaşa dəyişin.',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, type: 'image/jpeg' }],
+  },
+  twitter: { card: 'summary_large_image' },
 }
 
 export const viewport: Viewport = {
